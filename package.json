@@ -22,12 +22,20 @@
     "mongoose": "^9.11.4"
   },
   "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.6.11",
     "concurrently": "^10.0.7",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "overrides": {
     "nodemon": {
       "minimatch": "11.0.1"
     }
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
